@@ -1,0 +1,687 @@
+text,expected_label
+I disliked the crew on this airline.,NEGATIVE
+The phone was terrible. Would not recommend.,NEGATIVE
+My flight was poor overall.,NEGATIVE
+I regret trying this charger.,NEGATIVE
+The landing was wonderful. Will definitely come back.,POSITIVE
+I loved the luggage handling on this airline. Five stars from me.,POSITIVE
+The check-in was horrible. Very disappointed.,NEGATIVE
+This phone is perfect.,POSITIVE
+I loved the legroom on this airline. Highly recommended.,POSITIVE
+The food was worst.,NEGATIVE
+This camera is delightful.,POSITIVE
+The charger was horrible.,NEGATIVE
+The phone arrived in London quickly and was outstanding.,POSITIVE
+The luggage handling was terrible.,NEGATIVE
+We ate dinner at Emily's place in Paris and the coffee was superb. Worth every rupee.,POSITIVE
+I bought the delivery for James in Paris and it was excellent.,POSITIVE
+I disliked the landing on this airline. Never again.,NEGATIVE
+This delivery is disgusting. Very disappointed.,NEGATIVE
+The legroom was poor.,NEGATIVE
+The pizza was horrible. Very disappointed.,NEGATIVE
+This keyboard is worst. Would not recommend.,NEGATIVE
+Honestly the biryani was fantastic.,POSITIVE
+I loved the landing on this airline.,POSITIVE
+Honestly the atmosphere was disgusting.,NEGATIVE
+The waiter was lovely. Five stars from me.,POSITIVE
+Honestly the pizza was amazing.,POSITIVE
+This phone is dreadful.,NEGATIVE
+The service was outstanding.,POSITIVE
+This camera is fantastic.,POSITIVE
+I loved the pizza here.,POSITIVE
+I adored the crew on this airline.,POSITIVE
+Flight with Robert to Madrid: the boarding was perfect.,POSITIVE
+I recommend the pizza here. Totally satisfied.,POSITIVE
+Honestly the service was wonderful.,POSITIVE
+The boarding was lovely.,POSITIVE
+I appreciated the luggage handling on this airline. Highly recommended.,POSITIVE
+My crew was awful overall. Complete waste of money.,NEGATIVE
+Honestly the waiter was delightful. Worth every rupee.,POSITIVE
+Honestly the staff was terrible.,NEGATIVE
+The pizza was dreadful.,NEGATIVE
+I appreciated the seat on this airline. Worth every rupee.,POSITIVE
+The dessert was superb. Worth every rupee.,POSITIVE
+My check-in was awful overall. Would not recommend.,NEGATIVE
+The packaging arrived in Dallas quickly and was worst. Total letdown.,NEGATIVE
+The landing was fantastic.,POSITIVE
+I regret trying the cabin on this airline. Would not recommend.,NEGATIVE
+The pizza was lovely. Totally satisfied.,POSITIVE
+The crew was terrible.,NEGATIVE
+The pizza was poor.,NEGATIVE
+Honestly the waiter was perfect.,POSITIVE
+I cannot recommend the biryani here.,NEGATIVE
+The crew was perfect. Totally satisfied.,POSITIVE
+The staff was horrible.,NEGATIVE
+This headphones is excellent. Five stars from me.,POSITIVE
+I cannot recommend this phone. Very disappointed.,NEGATIVE
+I loved the check-in on this airline. Totally satisfied.,POSITIVE
+I disliked the check-in on this airline. Very disappointed.,NEGATIVE
+I disliked the meal on this airline. Very disappointed.,NEGATIVE
+The luggage handling was mediocre. Very disappointed.,NEGATIVE
+Honestly the pizza was worst. Very disappointed.,NEGATIVE
+This battery is great.,POSITIVE
+My flight was awful overall.,NEGATIVE
+Michael took us to a restaurant in Dallas; the karahi was mediocre. Total letdown.,NEGATIVE
+Honestly the dessert was delightful.,POSITIVE
+My flight was horrible overall. Never again.,NEGATIVE
+I flew from Madrid and the seat was poor.,NEGATIVE
+The keyboard was dreadful. Very disappointed.,NEGATIVE
+The waiter was delightful. Five stars from me.,POSITIVE
+This battery is excellent.,POSITIVE
+The waiter was excellent. Highly recommended.,POSITIVE
+The screen was disappointing.,NEGATIVE
+I adored this laptop. Worth every rupee.,POSITIVE
+The dessert was poor. Total letdown.,NEGATIVE
+My landing was outstanding overall. Five stars from me.,POSITIVE
+The phone was fantastic.,POSITIVE
+We ate dinner at John's place in Paris and the food was great.,POSITIVE
+This delivery is superb. Worth every rupee.,POSITIVE
+Michael took us to a restaurant in Sydney; the staff was horrible.,NEGATIVE
+Honestly the dessert was awful.,NEGATIVE
+This packaging is wonderful.,POSITIVE
+The screen was dreadful.,NEGATIVE
+The cabin was worst.,NEGATIVE
+We ate dinner at Emma's place in Dallas and the pizza was mediocre.,NEGATIVE
+The atmosphere was worst.,NEGATIVE
+The camera was worst.,NEGATIVE
+The karahi was poor. Very disappointed.,NEGATIVE
+The headphones was perfect. Five stars from me.,POSITIVE
+The landing was delightful.,POSITIVE
+I regret trying the check-in on this airline. Total letdown.,NEGATIVE
+The headphones was superb.,POSITIVE
+My crew was terrible overall. Very disappointed.,NEGATIVE
+This keyboard is wonderful. Highly recommended.,POSITIVE
+My crew was awful overall. Would not recommend.,NEGATIVE
+I bought the battery for John in London and it was outstanding.,POSITIVE
+I appreciated this delivery.,POSITIVE
+This packaging is amazing.,POSITIVE
+The seat was amazing. Totally satisfied.,POSITIVE
+The flight was horrible. Total letdown.,NEGATIVE
+The headphones was mediocre.,NEGATIVE
+The screen was terrible.,NEGATIVE
+I cannot recommend the check-in on this airline.,NEGATIVE
+Honestly the staff was outstanding. Worth every rupee.,POSITIVE
+Honestly the atmosphere was disappointing. Very disappointed.,NEGATIVE
+I bought the packaging for Robert in Madrid and it was poor. Total letdown.,NEGATIVE
+The dessert was superb. Totally satisfied.,POSITIVE
+The biryani was fantastic.,POSITIVE
+I cannot recommend the meal on this airline.,NEGATIVE
+The cabin was mediocre.,NEGATIVE
+I adored the karahi here.,POSITIVE
+Honestly the food was horrible. Never again.,NEGATIVE
+We ate dinner at John's place in Boston and the waiter was superb.,POSITIVE
+I loved this headphones. Worth every rupee.,POSITIVE
+The cabin was wonderful. Will definitely come back.,POSITIVE
+I recommend the coffee here.,POSITIVE
+This laptop is mediocre. Never again.,NEGATIVE
+Honestly the food was disappointing.,NEGATIVE
+I disliked the legroom on this airline. Complete waste of money.,NEGATIVE
+The crew was unacceptable.,NEGATIVE
+This keyboard is wonderful.,POSITIVE
+The biryani was delightful.,POSITIVE
+I enjoyed this packaging. Totally satisfied.,POSITIVE
+The luggage handling was poor. Total letdown.,NEGATIVE
+I adored the luggage handling on this airline. Five stars from me.,POSITIVE
+We ate dinner at Olivia's place in Seattle and the service was horrible.,NEGATIVE
+Emma took us to a restaurant in Sydney; the waiter was terrible. Very disappointed.,NEGATIVE
+I loved the luggage handling on this airline.,POSITIVE
+The phone was lovely. Totally satisfied.,POSITIVE
+Robert took us to a restaurant in Dallas; the food was horrible.,NEGATIVE
+I appreciated this laptop. Will definitely come back.,POSITIVE
+The flight was unacceptable. Very disappointed.,NEGATIVE
+I enjoyed the seat on this airline.,POSITIVE
+The landing was awful.,NEGATIVE
+I loved this delivery. Totally satisfied.,POSITIVE
+I regret buying the seat on this airline. Would not recommend.,NEGATIVE
+Honestly the dessert was outstanding.,POSITIVE
+Honestly the karahi was fantastic.,POSITIVE
+Honestly the coffee was terrible. Complete waste of money.,NEGATIVE
+I adored the crew on this airline.,POSITIVE
+The pizza was excellent.,POSITIVE
+My boarding was amazing overall. Totally satisfied.,POSITIVE
+I disliked this charger. Total letdown.,NEGATIVE
+The check-in was perfect.,POSITIVE
+My legroom was amazing overall.,POSITIVE
+I enjoyed the luggage handling on this airline.,POSITIVE
+I recommend this camera.,POSITIVE
+This battery is mediocre.,NEGATIVE
+I regret buying this battery. Total letdown.,NEGATIVE
+I bought the laptop for Mary in Berlin and it was excellent. Totally satisfied.,POSITIVE
+I hated the staff here.,NEGATIVE
+Honestly the atmosphere was fantastic. Worth every rupee.,POSITIVE
+I loved the check-in on this airline.,POSITIVE
+I loved the biryani here.,POSITIVE
+My landing was horrible overall.,NEGATIVE
+I cannot recommend this headphones. Total letdown.,NEGATIVE
+Honestly the dessert was worst. Total letdown.,NEGATIVE
+Flight with Sarah to Sydney: the luggage handling was awful.,NEGATIVE
+Honestly the service was fantastic.,POSITIVE
+The packaging was awful.,NEGATIVE
+The delivery was horrible.,NEGATIVE
+We ate dinner at James's place in Paris and the biryani was disappointing. Very disappointed.,NEGATIVE
+I regret trying the seat on this airline.,NEGATIVE
+My meal was terrible overall. Very disappointed.,NEGATIVE
+I disliked the waiter here. Complete waste of money.,NEGATIVE
+Honestly the staff was mediocre. Would not recommend.,NEGATIVE
+This screen is amazing.,POSITIVE
+Honestly the service was mediocre.,NEGATIVE
+The dessert was superb.,POSITIVE
+My boarding was terrible overall. Never again.,NEGATIVE
+Honestly the pizza was mediocre. Complete waste of money.,NEGATIVE
+I hated the coffee here. Very disappointed.,NEGATIVE
+The dessert was mediocre.,NEGATIVE
+Honestly the biryani was mediocre. Very disappointed.,NEGATIVE
+I recommend the crew on this airline. Highly recommended.,POSITIVE
+The legroom was terrible. Never again.,NEGATIVE
+My cabin was outstanding overall. Worth every rupee.,POSITIVE
+I cannot recommend the waiter here.,NEGATIVE
+The laptop arrived in Sydney quickly and was terrible.,NEGATIVE
+The atmosphere was fantastic. Will definitely come back.,POSITIVE
+I regret trying the boarding on this airline. Would not recommend.,NEGATIVE
+This delivery is awful.,NEGATIVE
+I regret buying this packaging.,NEGATIVE
+My check-in was fantastic overall. Will definitely come back.,POSITIVE
+I hated this charger. Never again.,NEGATIVE
+The battery was worst.,NEGATIVE
+I regret trying the karahi here.,NEGATIVE
+Honestly the pizza was horrible.,NEGATIVE
+I disliked the flight on this airline.,NEGATIVE
+Honestly the karahi was mediocre.,NEGATIVE
+I recommend the karahi here.,POSITIVE
+I appreciated the legroom on this airline.,POSITIVE
+The seat was terrible.,NEGATIVE
+Honestly the service was perfect. Will definitely come back.,POSITIVE
+The coffee was superb. Worth every rupee.,POSITIVE
+I cannot recommend the atmosphere here. Very disappointed.,NEGATIVE
+Honestly the biryani was delightful.,POSITIVE
+My cabin was outstanding overall.,POSITIVE
+My check-in was disappointing overall. Complete waste of money.,NEGATIVE
+The phone was disappointing. Total letdown.,NEGATIVE
+I regret buying the coffee here. Very disappointed.,NEGATIVE
+My flight was lovely overall. Worth every rupee.,POSITIVE
+The coffee was wonderful. Worth every rupee.,POSITIVE
+This battery is lovely. Highly recommended.,POSITIVE
+My cabin was outstanding overall. Will definitely come back.,POSITIVE
+This phone is amazing. Totally satisfied.,POSITIVE
+Honestly the biryani was wonderful.,POSITIVE
+We ate dinner at Emma's place in Sydney and the staff was disgusting. Would not recommend.,NEGATIVE
+I flew from Chicago and the cabin was perfect. Totally satisfied.,POSITIVE
+The cabin was delightful. Totally satisfied.,POSITIVE
+I recommend the waiter here.,POSITIVE
+This packaging is dreadful. Complete waste of money.,NEGATIVE
+Flight with Mary to Berlin: the luggage handling was perfect. Will definitely come back.,POSITIVE
+The dessert was unacceptable.,NEGATIVE
+This headphones is perfect.,POSITIVE
+My meal was dreadful overall. Total letdown.,NEGATIVE
+The pizza was disgusting. Never again.,NEGATIVE
+My luggage handling was superb overall. Totally satisfied.,POSITIVE
+I regret buying the dessert here. Very disappointed.,NEGATIVE
+The atmosphere was wonderful.,POSITIVE
+This charger is perfect. Totally satisfied.,POSITIVE
+The waiter was amazing.,POSITIVE
+I appreciated this camera. Highly recommended.,POSITIVE
+This battery is awful. Total letdown.,NEGATIVE
+I recommend the landing on this airline. Five stars from me.,POSITIVE
+I appreciated the seat on this airline. Five stars from me.,POSITIVE
+The coffee was terrible. Total letdown.,NEGATIVE
+The legroom was horrible. Total letdown.,NEGATIVE
+This battery is worst.,NEGATIVE
+I appreciated the cabin on this airline. Totally satisfied.,POSITIVE
+Honestly the food was disgusting.,NEGATIVE
+The screen was fantastic. Totally satisfied.,POSITIVE
+I enjoyed this delivery.,POSITIVE
+This packaging is great.,POSITIVE
+I recommend this screen. Highly recommended.,POSITIVE
+I disliked the dessert here. Complete waste of money.,NEGATIVE
+The cabin was disgusting.,NEGATIVE
+I regret trying this laptop. Total letdown.,NEGATIVE
+I loved this screen.,POSITIVE
+The battery was disappointing. Total letdown.,NEGATIVE
+The pizza was terrible.,NEGATIVE
+I loved this battery. Totally satisfied.,POSITIVE
+We ate dinner at Emily's place in Berlin and the atmosphere was amazing.,POSITIVE
+I disliked this laptop. Total letdown.,NEGATIVE
+The landing was perfect.,POSITIVE
+The luggage handling was horrible. Total letdown.,NEGATIVE
+Honestly the waiter was lovely. Highly recommended.,POSITIVE
+I flew from Sydney and the luggage handling was outstanding.,POSITIVE
+The headphones was unacceptable. Never again.,NEGATIVE
+This battery is disgusting. Total letdown.,NEGATIVE
+This phone is amazing.,POSITIVE
+The luggage handling was wonderful. Will definitely come back.,POSITIVE
+The keyboard was superb.,POSITIVE
+My meal was worst overall.,NEGATIVE
+I adored this keyboard.,POSITIVE
+I flew from London and the luggage handling was superb.,POSITIVE
+The atmosphere was lovely.,POSITIVE
+This phone is delightful. Will definitely come back.,POSITIVE
+I disliked the biryani here. Total letdown.,NEGATIVE
+The boarding was fantastic.,POSITIVE
+I enjoyed the meal on this airline.,POSITIVE
+Honestly the service was outstanding.,POSITIVE
+Honestly the staff was horrible. Complete waste of money.,NEGATIVE
+I disliked this battery. Very disappointed.,NEGATIVE
+The staff was great.,POSITIVE
+I hated this laptop.,NEGATIVE
+I bought the keyboard for Sarah in Toronto and it was wonderful. Worth every rupee.,POSITIVE
+Honestly the staff was wonderful.,POSITIVE
+I recommend this laptop.,POSITIVE
+Honestly the karahi was poor.,NEGATIVE
+I recommend the karahi here. Worth every rupee.,POSITIVE
+Honestly the karahi was lovely. Five stars from me.,POSITIVE
+The service was terrible. Very disappointed.,NEGATIVE
+The packaging arrived in Paris quickly and was great. Worth every rupee.,POSITIVE
+My seat was lovely overall. Worth every rupee.,POSITIVE
+The cabin was delightful.,POSITIVE
+We ate dinner at John's place in Boston and the food was wonderful. Totally satisfied.,POSITIVE
+I disliked the service here. Very disappointed.,NEGATIVE
+The waiter was disgusting.,NEGATIVE
+I hated the service here. Would not recommend.,NEGATIVE
+This delivery is superb.,POSITIVE
+My legroom was perfect overall.,POSITIVE
+The atmosphere was fantastic. Worth every rupee.,POSITIVE
+James took us to a restaurant in Berlin; the staff was wonderful.,POSITIVE
+My check-in was disappointing overall.,NEGATIVE
+We ate dinner at Robert's place in Sydney and the pizza was unacceptable. Very disappointed.,NEGATIVE
+This keyboard is outstanding.,POSITIVE
+I cannot recommend the coffee here. Would not recommend.,NEGATIVE
+The charger was terrible.,NEGATIVE
+The cabin was excellent.,POSITIVE
+This laptop is wonderful. Worth every rupee.,POSITIVE
+I cannot recommend this delivery.,NEGATIVE
+The cabin was unacceptable.,NEGATIVE
+The boarding was dreadful.,NEGATIVE
+I hated the waiter here.,NEGATIVE
+I hated the landing on this airline.,NEGATIVE
+We ate dinner at Sarah's place in Toronto and the food was awful.,NEGATIVE
+I flew from Toronto and the cabin was awful. Would not recommend.,NEGATIVE
+My flight was perfect overall.,POSITIVE
+The food was disappointing. Never again.,NEGATIVE
+Honestly the service was outstanding.,POSITIVE
+The charger was amazing.,POSITIVE
+The crew was lovely.,POSITIVE
+Honestly the food was poor. Very disappointed.,NEGATIVE
+The atmosphere was horrible. Complete waste of money.,NEGATIVE
+The screen was mediocre. Total letdown.,NEGATIVE
+This phone is lovely.,POSITIVE
+I adored the staff here. Worth every rupee.,POSITIVE
+The landing was disappointing.,NEGATIVE
+I regret buying this delivery.,NEGATIVE
+I adored this packaging. Totally satisfied.,POSITIVE
+I cannot recommend this headphones.,NEGATIVE
+Michael took us to a restaurant in Toronto; the atmosphere was mediocre.,NEGATIVE
+I adored this charger.,POSITIVE
+Honestly the staff was dreadful.,NEGATIVE
+The packaging was wonderful. Totally satisfied.,POSITIVE
+We ate dinner at James's place in Boston and the dessert was lovely.,POSITIVE
+I disliked the legroom on this airline.,NEGATIVE
+The headphones arrived in Dallas quickly and was unacceptable. Total letdown.,NEGATIVE
+My flight was disgusting overall.,NEGATIVE
+I loved the legroom on this airline.,POSITIVE
+The crew was superb.,POSITIVE
+This phone is disappointing.,NEGATIVE
+This delivery is dreadful.,NEGATIVE
+I flew from Berlin and the flight was excellent.,POSITIVE
+My crew was fantastic overall. Totally satisfied.,POSITIVE
+The landing was lovely.,POSITIVE
+Honestly the staff was excellent.,POSITIVE
+The packaging was delightful.,POSITIVE
+The laptop was horrible.,NEGATIVE
+Honestly the pizza was horrible.,NEGATIVE
+Honestly the service was excellent. Will definitely come back.,POSITIVE
+I adored the landing on this airline.,POSITIVE
+I loved this laptop. Highly recommended.,POSITIVE
+The boarding was terrible. Very disappointed.,NEGATIVE
+I adored the service here. Five stars from me.,POSITIVE
+The flight was terrible.,NEGATIVE
+The dessert was outstanding.,POSITIVE
+I loved the service here.,POSITIVE
+My boarding was disgusting overall.,NEGATIVE
+This screen is excellent.,POSITIVE
+I recommend the dessert here. Worth every rupee.,POSITIVE
+I loved this screen. Worth every rupee.,POSITIVE
+I cannot recommend this laptop. Would not recommend.,NEGATIVE
+The meal was dreadful. Very disappointed.,NEGATIVE
+Honestly the service was poor.,NEGATIVE
+I regret trying this battery.,NEGATIVE
+Honestly the pizza was excellent. Highly recommended.,POSITIVE
+I loved the flight on this airline. Totally satisfied.,POSITIVE
+I enjoyed this keyboard. Highly recommended.,POSITIVE
+Honestly the food was lovely.,POSITIVE
+This screen is excellent. Worth every rupee.,POSITIVE
+My legroom was fantastic overall.,POSITIVE
+I loved this keyboard. Totally satisfied.,POSITIVE
+I bought the phone for Mary in Paris and it was perfect.,POSITIVE
+The service was disappointing.,NEGATIVE
+I cannot recommend the biryani here. Would not recommend.,NEGATIVE
+I regret trying the dessert here. Total letdown.,NEGATIVE
+My flight was superb overall. Totally satisfied.,POSITIVE
+The check-in was disappointing.,NEGATIVE
+My luggage handling was worst overall. Very disappointed.,NEGATIVE
+This battery is delightful. Will definitely come back.,POSITIVE
+Honestly the atmosphere was perfect.,POSITIVE
+This screen is mediocre. Would not recommend.,NEGATIVE
+I flew from Sydney and the legroom was poor.,NEGATIVE
+The biryani was poor. Total letdown.,NEGATIVE
+Honestly the pizza was mediocre. Never again.,NEGATIVE
+The waiter was dreadful. Never again.,NEGATIVE
+The waiter was worst.,NEGATIVE
+My landing was great overall. Highly recommended.,POSITIVE
+I flew from Paris and the legroom was fantastic.,POSITIVE
+I adored the luggage handling on this airline. Totally satisfied.,POSITIVE
+I regret trying this camera. Complete waste of money.,NEGATIVE
+I hated the pizza here.,NEGATIVE
+I adored the meal on this airline.,POSITIVE
+This delivery is lovely. Will definitely come back.,POSITIVE
+The flight was great. Totally satisfied.,POSITIVE
+My cabin was dreadful overall. Would not recommend.,NEGATIVE
+The headphones was awful.,NEGATIVE
+I enjoyed the luggage handling on this airline.,POSITIVE
+I regret trying this phone. Would not recommend.,NEGATIVE
+The food was unacceptable. Complete waste of money.,NEGATIVE
+This packaging is mediocre.,NEGATIVE
+Flight with James to Paris: the flight was perfect.,POSITIVE
+My luggage handling was excellent overall. Totally satisfied.,POSITIVE
+The seat was superb.,POSITIVE
+The battery was disappointing.,NEGATIVE
+This laptop is delightful. Highly recommended.,POSITIVE
+I flew from Boston and the luggage handling was fantastic.,POSITIVE
+I disliked this charger.,NEGATIVE
+The dessert was fantastic.,POSITIVE
+I regret trying the waiter here.,NEGATIVE
+The food was worst. Would not recommend.,NEGATIVE
+The seat was lovely.,POSITIVE
+The legroom was awful.,NEGATIVE
+I recommend the boarding on this airline.,POSITIVE
+The service was wonderful. Highly recommended.,POSITIVE
+My meal was unacceptable overall.,NEGATIVE
+Honestly the pizza was awful.,NEGATIVE
+I loved the landing on this airline. Totally satisfied.,POSITIVE
+I recommend the landing on this airline.,POSITIVE
+I bought the keyboard for Sarah in Sydney and it was horrible.,NEGATIVE
+I hated the flight on this airline.,NEGATIVE
+I recommend this laptop.,POSITIVE
+Mary took us to a restaurant in Berlin; the dessert was excellent.,POSITIVE
+Mary took us to a restaurant in Berlin; the atmosphere was unacceptable.,NEGATIVE
+I bought the battery for John in Chicago and it was lovely.,POSITIVE
+I bought the battery for Sarah in Madrid and it was unacceptable. Would not recommend.,NEGATIVE
+This phone is unacceptable.,NEGATIVE
+I flew from Sydney and the flight was delightful.,POSITIVE
+James took us to a restaurant in Chicago; the waiter was unacceptable.,NEGATIVE
+I enjoyed the seat on this airline. Five stars from me.,POSITIVE
+My legroom was horrible overall. Complete waste of money.,NEGATIVE
+Honestly the service was poor. Complete waste of money.,NEGATIVE
+Honestly the atmosphere was disgusting.,NEGATIVE
+Honestly the biryani was lovely.,POSITIVE
+This camera is excellent.,POSITIVE
+This camera is lovely.,POSITIVE
+Flight with Mary to Chicago: the cabin was lovely. Highly recommended.,POSITIVE
+The headphones was delightful.,POSITIVE
+My landing was amazing overall. Worth every rupee.,POSITIVE
+The biryani was mediocre.,NEGATIVE
+I cannot recommend this charger.,NEGATIVE
+The legroom was dreadful. Would not recommend.,NEGATIVE
+The phone was poor. Total letdown.,NEGATIVE
+I bought the screen for Olivia in Madrid and it was unacceptable.,NEGATIVE
+I hated the pizza here. Never again.,NEGATIVE
+My landing was disgusting overall. Total letdown.,NEGATIVE
+I enjoyed the landing on this airline.,POSITIVE
+I regret trying the food here. Complete waste of money.,NEGATIVE
+I recommend this charger.,POSITIVE
+Honestly the pizza was perfect.,POSITIVE
+My cabin was excellent overall. Will definitely come back.,POSITIVE
+The legroom was terrible. Would not recommend.,NEGATIVE
+My meal was disgusting overall.,NEGATIVE
+I recommend the flight on this airline. Will definitely come back.,POSITIVE
+This camera is lovely. Highly recommended.,POSITIVE
+The phone was horrible.,NEGATIVE
+This battery is delightful.,POSITIVE
+The service was wonderful.,POSITIVE
+The charger was perfect. Highly recommended.,POSITIVE
+The luggage handling was great. Worth every rupee.,POSITIVE
+The service was superb. Will definitely come back.,POSITIVE
+The legroom was fantastic.,POSITIVE
+My luggage handling was lovely overall.,POSITIVE
+The headphones was superb. Worth every rupee.,POSITIVE
+I bought the headphones for John in Paris and it was outstanding. Totally satisfied.,POSITIVE
+I enjoyed this battery.,POSITIVE
+I enjoyed this laptop.,POSITIVE
+Honestly the atmosphere was poor.,NEGATIVE
+The phone was great. Totally satisfied.,POSITIVE
+The landing was awful.,NEGATIVE
+I loved the coffee here.,POSITIVE
+I adored the cabin on this airline. Will definitely come back.,POSITIVE
+I adored this keyboard. Totally satisfied.,POSITIVE
+The flight was lovely. Five stars from me.,POSITIVE
+I regret buying the karahi here.,NEGATIVE
+I hated the coffee here.,NEGATIVE
+I appreciated this camera. Worth every rupee.,POSITIVE
+Flight with John to Boston: the boarding was wonderful. Worth every rupee.,POSITIVE
+The delivery arrived in Seattle quickly and was awful.,NEGATIVE
+Honestly the staff was horrible.,NEGATIVE
+I loved the food here. Totally satisfied.,POSITIVE
+I adored the check-in on this airline.,POSITIVE
+The biryani was amazing.,POSITIVE
+My luggage handling was poor overall. Never again.,NEGATIVE
+I appreciated the check-in on this airline.,POSITIVE
+My meal was disappointing overall.,NEGATIVE
+The keyboard was excellent.,POSITIVE
+My boarding was disgusting overall. Never again.,NEGATIVE
+I regret trying this keyboard.,NEGATIVE
+My seat was perfect overall.,POSITIVE
+Honestly the staff was perfect.,POSITIVE
+I regret trying the check-in on this airline.,NEGATIVE
+This laptop is poor.,NEGATIVE
+My meal was dreadful overall.,NEGATIVE
+I regret buying the waiter here.,NEGATIVE
+Honestly the biryani was great. Worth every rupee.,POSITIVE
+Honestly the dessert was mediocre. Never again.,NEGATIVE
+My boarding was horrible overall. Would not recommend.,NEGATIVE
+My boarding was amazing overall. Will definitely come back.,POSITIVE
+I loved the dessert here. Will definitely come back.,POSITIVE
+The karahi was poor. Never again.,NEGATIVE
+Honestly the service was wonderful. Worth every rupee.,POSITIVE
+I disliked the karahi here. Never again.,NEGATIVE
+The keyboard was perfect.,POSITIVE
+Robert took us to a restaurant in Seattle; the atmosphere was poor.,NEGATIVE
+Honestly the biryani was mediocre. Never again.,NEGATIVE
+I cannot recommend the check-in on this airline. Never again.,NEGATIVE
+Honestly the karahi was excellent.,POSITIVE
+My check-in was excellent overall.,POSITIVE
+Honestly the food was fantastic. Five stars from me.,POSITIVE
+I regret trying the staff here.,NEGATIVE
+Honestly the atmosphere was awful.,NEGATIVE
+I recommend this delivery.,POSITIVE
+The meal was wonderful. Worth every rupee.,POSITIVE
+I hated the atmosphere here. Would not recommend.,NEGATIVE
+The camera was horrible.,NEGATIVE
+I regret buying the meal on this airline. Complete waste of money.,NEGATIVE
+I appreciated the check-in on this airline. Highly recommended.,POSITIVE
+The biryani was disgusting. Very disappointed.,NEGATIVE
+My landing was wonderful overall.,POSITIVE
+This headphones is poor. Very disappointed.,NEGATIVE
+The karahi was horrible. Complete waste of money.,NEGATIVE
+This screen is outstanding.,POSITIVE
+I regret buying this battery. Never again.,NEGATIVE
+The boarding was disgusting.,NEGATIVE
+This laptop is amazing.,POSITIVE
+I hated the boarding on this airline.,NEGATIVE
+The pizza was delightful. Will definitely come back.,POSITIVE
+I cannot recommend this laptop.,NEGATIVE
+I cannot recommend the cabin on this airline.,NEGATIVE
+This delivery is amazing.,POSITIVE
+The cabin was outstanding.,POSITIVE
+My crew was worst overall.,NEGATIVE
+My seat was disappointing overall. Never again.,NEGATIVE
+This screen is great.,POSITIVE
+The coffee was awful.,NEGATIVE
+I cannot recommend the dessert here. Would not recommend.,NEGATIVE
+I bought the packaging for Mary in Berlin and it was terrible.,NEGATIVE
+I adored the service here.,POSITIVE
+The coffee was awful. Would not recommend.,NEGATIVE
+I appreciated the staff here.,POSITIVE
+The dessert was disappointing. Total letdown.,NEGATIVE
+I bought the delivery for Olivia in Sydney and it was disappointing.,NEGATIVE
+This phone is poor. Very disappointed.,NEGATIVE
+We ate dinner at David's place in Chicago and the biryani was excellent. Totally satisfied.,POSITIVE
+Honestly the food was excellent.,POSITIVE
+The packaging was unacceptable. Would not recommend.,NEGATIVE
+I loved the pizza here. Highly recommended.,POSITIVE
+Flight with Mary to Boston: the check-in was perfect.,POSITIVE
+This screen is mediocre. Never again.,NEGATIVE
+I disliked the service here.,NEGATIVE
+My boarding was disappointing overall. Very disappointed.,NEGATIVE
+My meal was excellent overall.,POSITIVE
+I disliked this laptop. Never again.,NEGATIVE
+I cannot recommend this charger. Very disappointed.,NEGATIVE
+This charger is outstanding.,POSITIVE
+Honestly the atmosphere was fantastic.,POSITIVE
+Sarah took us to a restaurant in Sydney; the pizza was disappointing. Never again.,NEGATIVE
+The delivery was dreadful. Total letdown.,NEGATIVE
+This charger is dreadful. Would not recommend.,NEGATIVE
+This camera is dreadful. Would not recommend.,NEGATIVE
+Honestly the staff was fantastic.,POSITIVE
+The seat was disgusting.,NEGATIVE
+The crew was disappointing.,NEGATIVE
+The packaging arrived in Seattle quickly and was horrible.,NEGATIVE
+I flew from Chicago and the legroom was great.,POSITIVE
+The battery was mediocre.,NEGATIVE
+I appreciated this phone.,POSITIVE
+Honestly the coffee was dreadful. Complete waste of money.,NEGATIVE
+We ate dinner at James's place in Boston and the biryani was wonderful.,POSITIVE
+The headphones arrived in Toronto quickly and was awful.,NEGATIVE
+I regret buying the coffee here. Would not recommend.,NEGATIVE
+The charger was dreadful.,NEGATIVE
+The staff was horrible. Complete waste of money.,NEGATIVE
+Honestly the waiter was lovely.,POSITIVE
+I appreciated this phone.,POSITIVE
+My landing was poor overall. Total letdown.,NEGATIVE
+I cannot recommend the coffee here.,NEGATIVE
+This charger is mediocre. Never again.,NEGATIVE
+I regret trying the meal on this airline.,NEGATIVE
+I recommend the biryani here.,POSITIVE
+The legroom was terrible. Total letdown.,NEGATIVE
+The food was wonderful.,POSITIVE
+I regret trying the service here.,NEGATIVE
+This phone is excellent.,POSITIVE
+I enjoyed this charger. Worth every rupee.,POSITIVE
+My cabin was wonderful overall.,POSITIVE
+The battery was unacceptable.,NEGATIVE
+The laptop was great.,POSITIVE
+I regret buying the karahi here. Total letdown.,NEGATIVE
+I recommend the cabin on this airline.,POSITIVE
+The biryani was perfect. Worth every rupee.,POSITIVE
+I appreciated the food here.,POSITIVE
+Sarah took us to a restaurant in Madrid; the staff was unacceptable.,NEGATIVE
+I disliked the karahi here.,NEGATIVE
+The seat was dreadful. Very disappointed.,NEGATIVE
+I hated the pizza here. Total letdown.,NEGATIVE
+My boarding was great overall.,POSITIVE
+Honestly the atmosphere was fantastic. Totally satisfied.,POSITIVE
+The legroom was excellent.,POSITIVE
+The biryani was disappointing.,NEGATIVE
+The charger was great. Will definitely come back.,POSITIVE
+I loved the dessert here.,POSITIVE
+This delivery is terrible. Complete waste of money.,NEGATIVE
+My crew was amazing overall.,POSITIVE
+The karahi was fantastic.,POSITIVE
+Emily took us to a restaurant in Berlin; the staff was fantastic. Totally satisfied.,POSITIVE
+This keyboard is dreadful. Complete waste of money.,NEGATIVE
+The legroom was lovely. Will definitely come back.,POSITIVE
+The luggage handling was wonderful.,POSITIVE
+I hated the staff here. Would not recommend.,NEGATIVE
+Flight with Michael to Madrid: the cabin was dreadful. Would not recommend.,NEGATIVE
+I cannot recommend the luggage handling on this airline. Would not recommend.,NEGATIVE
+I regret buying this camera. Would not recommend.,NEGATIVE
+I hated the cabin on this airline. Complete waste of money.,NEGATIVE
+This screen is awful. Complete waste of money.,NEGATIVE
+This packaging is delightful. Worth every rupee.,POSITIVE
+I appreciated the atmosphere here.,POSITIVE
+This screen is dreadful.,NEGATIVE
+I loved this packaging. Will definitely come back.,POSITIVE
+The biryani was awful.,NEGATIVE
+Honestly the waiter was wonderful.,POSITIVE
+Flight with Emma to Seattle: the boarding was horrible.,NEGATIVE
+The pizza was perfect. Will definitely come back.,POSITIVE
+This headphones is awful.,NEGATIVE
+This camera is disgusting.,NEGATIVE
+Honestly the service was amazing.,POSITIVE
+I regret trying the biryani here.,NEGATIVE
+This laptop is wonderful.,POSITIVE
+The legroom was lovely.,POSITIVE
+I appreciated the boarding on this airline.,POSITIVE
+The phone was excellent.,POSITIVE
+We ate dinner at Robert's place in Dallas and the biryani was disappointing.,NEGATIVE
+Honestly the staff was fantastic. Will definitely come back.,POSITIVE
+I regret buying the landing on this airline. Would not recommend.,NEGATIVE
+My landing was disappointing overall. Complete waste of money.,NEGATIVE
+I enjoyed this packaging. Worth every rupee.,POSITIVE
+I enjoyed the meal on this airline.,POSITIVE
+I regret buying the flight on this airline. Never again.,NEGATIVE
+The luggage handling was awful. Very disappointed.,NEGATIVE
+I flew from Madrid and the meal was awful. Total letdown.,NEGATIVE
+My luggage handling was mediocre overall. Never again.,NEGATIVE
+The packaging was unacceptable.,NEGATIVE
+The laptop was great.,POSITIVE
+I flew from London and the legroom was delightful.,POSITIVE
+I hated this phone. Complete waste of money.,NEGATIVE
+The delivery was disappointing.,NEGATIVE
+This laptop is disappointing.,NEGATIVE
+Honestly the food was delightful.,POSITIVE
+I recommend the food here. Highly recommended.,POSITIVE
+The coffee was perfect. Five stars from me.,POSITIVE
+The waiter was horrible.,NEGATIVE
+I disliked the meal on this airline. Total letdown.,NEGATIVE
+My boarding was mediocre overall. Never again.,NEGATIVE
+I flew from Madrid and the cabin was dreadful. Complete waste of money.,NEGATIVE
+The battery was outstanding. Will definitely come back.,POSITIVE
+I adored the meal on this airline. Worth every rupee.,POSITIVE
+The meal was excellent.,POSITIVE
+The pizza was outstanding.,POSITIVE
+My check-in was wonderful overall. Totally satisfied.,POSITIVE
+I regret buying the dessert here.,NEGATIVE
+The seat was worst.,NEGATIVE
+My luggage handling was excellent overall.,POSITIVE
+We ate dinner at John's place in Chicago and the biryani was perfect.,POSITIVE
+I appreciated this packaging.,POSITIVE
+This screen is superb. Totally satisfied.,POSITIVE
+Honestly the biryani was horrible. Complete waste of money.,NEGATIVE
+The meal was unacceptable.,NEGATIVE
+I flew from Madrid and the meal was awful. Very disappointed.,NEGATIVE
+I flew from London and the luggage handling was fantastic. Five stars from me.,POSITIVE
+I cannot recommend this charger. Complete waste of money.,NEGATIVE
+Honestly the dessert was superb. Worth every rupee.,POSITIVE
+Honestly the food was unacceptable.,NEGATIVE
+I disliked the pizza here.,NEGATIVE
+I regret trying this camera.,NEGATIVE
+I flew from Dallas and the meal was terrible.,NEGATIVE
+I recommend this headphones. Highly recommended.,POSITIVE
+The boarding was disappointing.,NEGATIVE
+Honestly the coffee was superb.,POSITIVE
+I adored this screen.,POSITIVE
+My cabin was delightful overall.,POSITIVE
+The karahi was great. Worth every rupee.,POSITIVE
+This screen is wonderful.,POSITIVE
+My legroom was poor overall. Total letdown.,NEGATIVE
+The seat was wonderful.,POSITIVE
+Flight with Emily to London: the cabin was horrible.,NEGATIVE
+The boarding was delightful.,POSITIVE
+I adored the meal on this airline. Five stars from me.,POSITIVE
+This charger is great.,POSITIVE
+I regret buying this headphones.,NEGATIVE
+This headphones is horrible.,NEGATIVE
+Honestly the coffee was lovely.,POSITIVE
+Honestly the atmosphere was disgusting. Would not recommend.,NEGATIVE
+The camera was outstanding. Highly recommended.,POSITIVE
+I loved this delivery. Highly recommended.,POSITIVE
+The luggage handling was horrible.,NEGATIVE
+The dessert was delightful. Five stars from me.,POSITIVE
+I enjoyed this keyboard. Worth every rupee.,POSITIVE
+The dessert was mediocre.,NEGATIVE
+The battery was disgusting.,NEGATIVE
+The coffee was perfect. Worth every rupee.,POSITIVE
+My meal was awful overall. Very disappointed.,NEGATIVE
+I cannot recommend this laptop. Complete waste of money.,NEGATIVE
+The karahi was disgusting.,NEGATIVE
+The phone was wonderful.,POSITIVE
+The laptop was worst. Total letdown.,NEGATIVE

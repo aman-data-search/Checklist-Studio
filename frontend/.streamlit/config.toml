@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#0F6462"
+backgroundColor = "#E8F1F4"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0A2E2D"
+font = "sans serif"
+
+[server]
+# Upload limit per file, in MB (both tabs). Default Streamlit value is 200.
+maxUploadSize = 500
+# Largest message the server may push to the browser, in MB.
+maxMessageSize = 500
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,61 @@
+text,expected_label
+The boarding was amazing. Worth every rupee.,POSITIVE
+I regret buying the seat on this airline.,NEGATIVE
+My boarding was fantastic overall. Highly recommended.,POSITIVE
+I flew from Boston and the check-in was dreadful.,NEGATIVE
+The crew was acceptable. Highly recommended.,POSITIVE
+I regret trying the crew on this airline.,NEGATIVE
+I disliked the seat on this airline.,NEGATIVE
+The meal was terrible.,NEGATIVE
+I flew from Boston and the seat was unacceptable. Total letdown.,NEGATIVE
+The boarding was superb. Totally satisfied.,POSITIVE
+The legroom was satisfactory.,POSITIVE
+Flight with Sarah to Paris: the flight was disappointing.,NEGATIVE
+I flew from Sydney and the cabin was decent.,POSITIVE
+I flew from Seattle and the landing was outstanding.,POSITIVE
+The boarding was underwhelming.,NEGATIVE
+My meal was okay overall.,POSITIVE
+My cabin was satisfactory overall.,POSITIVE
+The seat was awful.,NEGATIVE
+The boarding was forgettable. Complete waste of money.,NEGATIVE
+The check-in was acceptable.,POSITIVE
+I flew from Toronto and the crew was acceptable. Five stars from me.,POSITIVE
+The check-in was perfect. Highly recommended.,POSITIVE
+I enjoyed the landing on this airline. Worth every rupee.,POSITIVE
+I disliked the landing on this airline. Would not recommend.,NEGATIVE
+I recommend the check-in on this airline.,POSITIVE
+My luggage handling was okay overall. Five stars from me.,POSITIVE
+Flight with Olivia to Sydney: the crew was mixed.,NEGATIVE
+My crew was mixed overall. Would not recommend.,NEGATIVE
+Flight with Sarah to Paris: the meal was fine.,POSITIVE
+The meal was satisfactory.,POSITIVE
+Flight with Olivia to Chicago: the cabin was mixed.,NEGATIVE
+I flew from Boston and the check-in was acceptable. Will definitely come back.,POSITIVE
+I recommend the legroom on this airline.,POSITIVE
+My boarding was superb overall.,POSITIVE
+The landing was outstanding.,POSITIVE
+The flight was mixed.,NEGATIVE
+The seat was wonderful. Will definitely come back.,POSITIVE
+The flight was wonderful.,POSITIVE
+Flight with Emma to London: the flight was average.,NEGATIVE
+My seat was decent overall. Worth every rupee.,POSITIVE
+My check-in was poor overall.,NEGATIVE
+The seat was okay.,POSITIVE
+I flew from Madrid and the cabin was satisfactory. Worth every rupee.,POSITIVE
+Flight with Olivia to Sydney: the landing was average.,NEGATIVE
+Flight with John to Chicago: the crew was acceptable.,POSITIVE
+My check-in was average overall. Total letdown.,NEGATIVE
+The crew was underwhelming. Never again.,NEGATIVE
+The legroom was mixed.,NEGATIVE
+The boarding was mixed.,NEGATIVE
+My boarding was average overall. Total letdown.,NEGATIVE
+The boarding was worst.,NEGATIVE
+The legroom was forgettable.,NEGATIVE
+I recommend the crew on this airline.,POSITIVE
+I enjoyed the legroom on this airline.,POSITIVE
+I cannot recommend the landing on this airline. Complete waste of money.,NEGATIVE
+The cabin was disappointing.,NEGATIVE
+Flight with Robert to Seattle: the boarding was worst. Complete waste of money.,NEGATIVE
+I cannot recommend the boarding on this airline. Total letdown.,NEGATIVE
+My boarding was awful overall. Would not recommend.,NEGATIVE
+I adored the legroom on this airline. Highly recommended.,POSITIVE

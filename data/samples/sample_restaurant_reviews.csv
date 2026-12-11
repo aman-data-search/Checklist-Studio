@@ -1,0 +1,61 @@
+text,expected_label
+The karahi was so-so. Total letdown.,NEGATIVE
+The coffee was worst.,NEGATIVE
+James took us to a restaurant in Boston; the dessert was excellent.,POSITIVE
+Honestly the atmosphere was so-so.,NEGATIVE
+We ate dinner at Michael's place in Sydney and the biryani was okay. Five stars from me.,POSITIVE
+We ate dinner at Michael's place in Madrid and the staff was mixed.,NEGATIVE
+I recommend the staff here. Highly recommended.,POSITIVE
+The pizza was so-so.,NEGATIVE
+Emma took us to a restaurant in Toronto; the coffee was unacceptable.,NEGATIVE
+We ate dinner at John's place in Seattle and the food was amazing.,POSITIVE
+Honestly the dessert was acceptable.,POSITIVE
+We ate dinner at David's place in Sydney and the dessert was average.,NEGATIVE
+James took us to a restaurant in Chicago; the waiter was outstanding. Will definitely come back.,POSITIVE
+Emma took us to a restaurant in London; the pizza was mediocre. Complete waste of money.,NEGATIVE
+Honestly the atmosphere was mixed.,NEGATIVE
+John took us to a restaurant in Berlin; the food was fantastic.,POSITIVE
+I recommend the dessert here.,POSITIVE
+The karahi was outstanding.,POSITIVE
+I enjoyed the atmosphere here.,POSITIVE
+The coffee was wonderful. Highly recommended.,POSITIVE
+Olivia took us to a restaurant in Seattle; the coffee was dreadful.,NEGATIVE
+I regret buying the coffee here.,NEGATIVE
+I hated the atmosphere here.,NEGATIVE
+I enjoyed the food here. Highly recommended.,POSITIVE
+The service was disgusting.,NEGATIVE
+We ate dinner at Olivia's place in Boston and the biryani was so-so. Would not recommend.,NEGATIVE
+Honestly the biryani was dreadful.,NEGATIVE
+The karahi was forgettable.,NEGATIVE
+We ate dinner at Emma's place in Paris and the food was delightful.,POSITIVE
+Honestly the staff was forgettable.,NEGATIVE
+We ate dinner at Mary's place in Boston and the food was acceptable. Will definitely come back.,POSITIVE
+Honestly the karahi was amazing.,POSITIVE
+The waiter was excellent.,POSITIVE
+Honestly the dessert was fantastic.,POSITIVE
+David took us to a restaurant in Chicago; the waiter was excellent. Worth every rupee.,POSITIVE
+Honestly the service was fantastic. Highly recommended.,POSITIVE
+We ate dinner at Sarah's place in Dallas and the karahi was great. Five stars from me.,POSITIVE
+The service was mediocre. Never again.,NEGATIVE
+The coffee was dreadful.,NEGATIVE
+Honestly the coffee was wonderful.,POSITIVE
+I disliked the atmosphere here.,NEGATIVE
+Honestly the coffee was fantastic. Highly recommended.,POSITIVE
+John took us to a restaurant in Paris; the karahi was great. Highly recommended.,POSITIVE
+The atmosphere was so-so.,NEGATIVE
+I adored the dessert here.,POSITIVE
+We ate dinner at David's place in Sydney and the food was mixed. Would not recommend.,NEGATIVE
+Honestly the waiter was acceptable. Highly recommended.,POSITIVE
+The staff was worst.,NEGATIVE
+Robert took us to a restaurant in Seattle; the food was decent.,POSITIVE
+The karahi was mixed.,NEGATIVE
+James took us to a restaurant in Paris; the dessert was excellent.,POSITIVE
+I cannot recommend the karahi here.,NEGATIVE
+The staff was fantastic.,POSITIVE
+Honestly the waiter was satisfactory. Five stars from me.,POSITIVE
+Sarah took us to a restaurant in Sydney; the biryani was superb.,POSITIVE
+We ate dinner at Robert's place in Boston and the waiter was poor.,NEGATIVE
+We ate dinner at Emma's place in Toronto and the pizza was worst. Would not recommend.,NEGATIVE
+Honestly the food was worst.,NEGATIVE
+Michael took us to a restaurant in Berlin; the atmosphere was mixed.,NEGATIVE
+Honestly the pizza was average. Would not recommend.,NEGATIVE

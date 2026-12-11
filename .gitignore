@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environment (created by run.py)
+.venv/
+venv/
+
+# Local outputs from Stage 2 inference / ad-hoc runs
+evaluated_suite.csv
+stress_test_suite.csv
+outputs/
+*.joblib
+
+# Streamlit
+.streamlit/secrets.toml
+frontend/.streamlit/secrets.toml
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

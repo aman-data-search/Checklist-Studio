@@ -1,0 +1,61 @@
+text,expected_label
+This screen is worst.,NEGATIVE
+This charger is disappointing.,NEGATIVE
+This headphones is lovely. Worth every rupee.,POSITIVE
+I bought the charger for James in Paris and it was lovely.,POSITIVE
+I bought the camera for John in Dallas and it was forgettable. Very disappointed.,NEGATIVE
+I bought the laptop for Michael in Paris and it was fantastic.,POSITIVE
+The battery arrived in Toronto quickly and was fine.,POSITIVE
+I bought the keyboard for David in London and it was superb.,POSITIVE
+The delivery was perfect.,POSITIVE
+This laptop is mixed.,NEGATIVE
+The charger was outstanding.,POSITIVE
+This camera is satisfactory. Highly recommended.,POSITIVE
+I hated this keyboard. Would not recommend.,NEGATIVE
+The charger was awful.,NEGATIVE
+The packaging was poor.,NEGATIVE
+The laptop arrived in Paris quickly and was forgettable.,NEGATIVE
+I appreciated this charger.,POSITIVE
+I bought the keyboard for Sarah in London and it was average.,NEGATIVE
+This headphones is average. Complete waste of money.,NEGATIVE
+I bought the battery for James in Berlin and it was worst.,NEGATIVE
+The camera arrived in Madrid quickly and was okay. Five stars from me.,POSITIVE
+I regret trying this delivery.,NEGATIVE
+I enjoyed this packaging.,POSITIVE
+The delivery was underwhelming.,NEGATIVE
+I bought the charger for James in London and it was mixed. Complete waste of money.,NEGATIVE
+I bought the laptop for Mary in Seattle and it was fine. Will definitely come back.,POSITIVE
+I bought the delivery for Emily in Paris and it was wonderful. Totally satisfied.,POSITIVE
+This keyboard is mixed.,NEGATIVE
+I disliked this battery. Total letdown.,NEGATIVE
+I bought the screen for Mary in Toronto and it was fantastic.,POSITIVE
+The charger arrived in Madrid quickly and was okay.,POSITIVE
+I bought the headphones for Robert in Dallas and it was satisfactory. Will definitely come back.,POSITIVE
+I hated this screen. Very disappointed.,NEGATIVE
+I bought the laptop for Emma in Sydney and it was so-so.,NEGATIVE
+The packaging was satisfactory. Highly recommended.,POSITIVE
+This camera is satisfactory.,POSITIVE
+This battery is disappointing. Would not recommend.,NEGATIVE
+I recommend this keyboard.,POSITIVE
+I bought the charger for Emily in Madrid and it was forgettable.,NEGATIVE
+The phone was underwhelming.,NEGATIVE
+This packaging is okay.,POSITIVE
+I bought the phone for James in Madrid and it was mixed.,NEGATIVE
+This laptop is wonderful. Highly recommended.,POSITIVE
+The phone arrived in Chicago quickly and was perfect. Five stars from me.,POSITIVE
+I recommend this headphones.,POSITIVE
+This keyboard is unacceptable. Complete waste of money.,NEGATIVE
+This keyboard is okay. Five stars from me.,POSITIVE
+I bought the laptop for Robert in Seattle and it was okay.,POSITIVE
+I disliked this phone.,NEGATIVE
+The keyboard was decent.,POSITIVE
+The packaging arrived in Berlin quickly and was decent.,POSITIVE
+The headphones was satisfactory. Will definitely come back.,POSITIVE
+I hated this phone.,NEGATIVE
+This laptop is amazing. Worth every rupee.,POSITIVE
+This delivery is disappointing.,NEGATIVE
+I regret buying this camera. Very disappointed.,NEGATIVE
+This laptop is outstanding. Five stars from me.,POSITIVE
+The phone arrived in Sydney quickly and was forgettable.,NEGATIVE
+The delivery was underwhelming. Complete waste of money.,NEGATIVE
+I bought the phone for Robert in Toronto and it was horrible. Would not recommend.,NEGATIVE
