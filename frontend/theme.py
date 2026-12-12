@@ -213,6 +213,7 @@ NAV_HTML = """
     <a href="#generator" target="_self">Generator</a>
     <a href="#how" target="_self">How it works</a>
     <a href="#why" target="_self">Why CheckList</a>
+    <a href="#about" target="_self">About</a>
     <a class="cta" href="#generator" target="_self">Start testing</a>
   </div>
 </div>

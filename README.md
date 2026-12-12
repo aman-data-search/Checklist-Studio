@@ -6,6 +6,47 @@ A classifier can score 90%+ accuracy and still flip its prediction over a single
 
 Built as an NLP semester project at Emerson University Multan (Faculty of Computing and Emerging Technologies), supervised by Mr. Ahsan.
 
+## About
+
+CheckList Studio is a behavioral stress-testing and quality-assurance web app for
+NLP text classifiers. Standard accuracy and F1 scores hide systematic blind spots:
+a model can look excellent on a held-out test set and still flip its prediction
+over a typo, change its answer when a person's name or city is swapped, misread a
+negation, or ignore a contradictory final clause. CheckList Studio turns the
+CheckList methodology (Ribeiro et al., ACL 2020) into a practical, browser-based
+audit that any student or practitioner can run in minutes.
+
+**What it does**
+
+- Generates deterministic linguistic stress tests across five capabilities —
+  robustness to noise, named-entity fairness, sentiment override, negation
+  handling and temporal shift — using Invariance (INV), Directional Expectation
+  (DIR) and Minimum Functionality (MFT) test types.
+- Keeps your model private: inference runs on your own machine through a
+  standalone template file (`inference/score_with_your_model.py`) or the bundled
+  baselines. Only plain-text CSV files move between stages; weights are never
+  uploaded.
+- Diagnoses failures instead of just counting them: every broken pair is
+  classified as a Hard Label Flip, Confidence Collapse, Shortcut / Keyword
+  Anchoring or Syntactic / Scope Failure, with capability heatmaps, a
+  before/after diff inspector, multi-model comparison and a downloadable
+  evaluation report.
+
+**Who it is for**
+
+NLP students and developers who want to audit a sentiment, toxicity, topic or
+intent classifier before deployment, and instructors who want a one-click demo
+(pre-evaluated audit included) for the classroom. By surfacing name/city bias
+and robustness flaws, the project supports UN SDG 9 (Industry, Innovation and
+Infrastructure) and SDG 10 (Reduced Inequalities).
+
+**How it is built**
+
+Six modules behind one command: a FastAPI ingestion/validation backend, a
+spaCy-powered perturbation engine, a behavioral evaluator, a local inference
+bridge, and a two-tab Streamlit + Plotly interface. See
+[docs/architecture.md](docs/architecture.md) for the full design.
+
 ## Quick start — one command
 
 Prerequisite: Python 3.10+.
@@ -130,27 +171,6 @@ Regenerating data assets:
 python scripts/build_datasets.py   # samples + training set (seed 42)
 python scripts/build_demo.py       # demo audits via the real pipeline
 ```
-
-## Team
-
-BS Data Science (Morning), Emerson University Multan — Muhammad Aman Ghouri, Masoom Sakina, Nimra Ashraf, Muskan Chaudhary, Ahbab Zainab, Ayesha Rizwan. Course instructor: Mr. Ahsan.
-
-| Module | Responsibility |
-|---|---|
-| 1 | CSV ingestion, schema validation, quarantine, FastAPI core |
-| 2 | Linguistic perturbation & stress-test engine (INV/DIR/MFT) |
-| 3 | Behavioral expectation & failure diagnostic engine |
-| 4 | Local inference bridge, benchmark datasets, QA |
-| 5 | Tab 1 — test suite generator UI |
-| 6 | Tab 2 — diagnostic audit dashboard UI |
-
-## Honest notes
-
-- The Hugging Face / DistilBERT inference backend is implemented against the `transformers` API but has not been run end-to-end by the team; the verified path is scikit-learn. It also needs `transformers` + `torch`, which are intentionally not in `requirements.txt`.
-- The bundled baseline trains on a **synthetic** template-generated corpus (`data/training/train_sentiment.csv`) with deliberate blind spots (no negation/temporal phrasing, an entity–sentiment skew), so the demo audit shows realistic failures. Sample-review accuracy is synthetic-template accuracy, not real-world performance.
-- Demo audits in `data/demo_audits/` are regenerated through the real pipeline (`scripts/build_demo.py`): sample datasets → Module 2 generation → baseline inference. They are genuine model outputs, not hand-edited numbers.
-- MFT negation/temporal templates and DIR override clauses are English and airline-flavoured; perturbation rules target English text classification.
-- The project supports UN SDG 9 (Industry, Innovation and Infrastructure) and SDG 10 (Reduced Inequalities) by making bias/robustness auditing accessible.
 
 ## References
 

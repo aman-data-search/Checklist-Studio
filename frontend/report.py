@@ -307,9 +307,8 @@ def report_html_fragment(rep: dict) -> str:
               f'red = below it.</p><table><tr><th>Model</th>{head}</tr>{mrows}</table>')
 
     detail = "<h3>3. Model details and recommendations</h3>" + "".join(_model_block(m, t_cap) for m in ms)
-    cross = "<h3>4. Overall recommendations</h3><ol>" + "".join(f"<li>{c}</li>" for c in rep["cross"]) + "</ol>"
     notes = '<p class="note" style="margin-top:14px"><b>Notes.</b> ' + " ".join(html.escape(n) for n in rep["notes"]) + "</p>"
-    return f'<div class="rpt">{summary}{verdicts}{matrix}{detail}{cross}{notes}</div>'
+    return f'<div class="rpt">{summary}{verdicts}{matrix}{detail}{notes}</div>'
 
 
 def report_standalone_html(rep: dict) -> str:

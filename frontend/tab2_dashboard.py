@@ -439,12 +439,12 @@ def render_tab2():
             st.markdown('<div class="ptitle">Capability &times; test type</div>'
                         '<div class="psub">Pass rate per cell, red means weak. Grey n/a = that capability never uses that test type.</div>',
                         unsafe_allow_html=True)
-            st.plotly_chart(_heatmap(res["heatmap"]), width="stretch", config={"displayModeBar": False})
+            st.plotly_chart(_heatmap(res["heatmap"]), config={"displayModeBar": False})
     with b:
         with st.container(key="panel_tax"):
             st.markdown('<div class="ptitle">Failure taxonomy</div>'
                         f'<div class="psub">{res["kpis"]["failed_tests"]:,} failed pairs by root cause</div>', unsafe_allow_html=True)
-            st.plotly_chart(_taxonomy(res["failure_breakdown"], res["kpis"]["failed_tests"]), width="stretch",
+            st.plotly_chart(_taxonomy(res["failure_breakdown"], res["kpis"]["failed_tests"]),
                             config={"displayModeBar": False})
 
     st.write("")
@@ -455,18 +455,18 @@ def render_tab2():
                 st.markdown('<div class="ptitle">Pass rate by capability</div>'
                             '<div class="psub">All models side by side. The dashed line is your per-capability target.</div>',
                             unsafe_allow_html=True)
-                st.plotly_chart(_cap_bars(rep), width="stretch", config={"displayModeBar": False})
+                st.plotly_chart(_cap_bars(rep), config={"displayModeBar": False})
         with d:
             with st.container(key="panel_modelheat"):
                 st.markdown('<div class="ptitle">Model &times; capability</div>'
                             '<div class="psub">Every cell is filled: the quickest way to see where each model breaks.</div>',
                             unsafe_allow_html=True)
-                st.plotly_chart(_model_heat(rep), width="stretch", config={"displayModeBar": False})
+                st.plotly_chart(_model_heat(rep), config={"displayModeBar": False})
     else:
         with st.container(key="panel_capbars"):
             st.markdown('<div class="ptitle">Pass rate by capability</div>'
                         '<div class="psub">The dashed line is your per-capability target.</div>', unsafe_allow_html=True)
-            st.plotly_chart(_cap_bars(rep), width="stretch", config={"displayModeBar": False})
+            st.plotly_chart(_cap_bars(rep), config={"displayModeBar": False})
 
     _inspector(res["results_df"], sel)
     _report_section(rep)
