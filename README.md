@@ -4,8 +4,6 @@
 
 A classifier can score 90%+ accuracy and still flip its prediction over a single typo, a swapped name or city, a negated phrase, or a contradictory final clause. CheckList Studio finds those blind spots. It adapts the CheckList behavioral-testing methodology (Ribeiro et al., 2020) into a model-agnostic, three-stage workflow: generate linguistic stress tests, run your model **locally** (weights never leave your machine), then diagnose exactly where and how it breaks.
 
-Built as an NLP semester project at Emerson University Multan (Faculty of Computing and Emerging Technologies), supervised by Mr. Ahsan.
-
 ## About
 
 CheckList Studio is a behavioral stress-testing and quality-assurance web app for

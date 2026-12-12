@@ -111,11 +111,11 @@ def render_about():
         Streamlit + Plotly frontend, launched with a single <i>python run.py</i>.</p></div>
     </div>
     <div class="glass" style="margin-top:16px"><div class="brief">
-      <div><h3>Built at Emerson University Multan</h3>
-        <p>CheckList Studio is an NLP semester project from the Faculty of Computing and Emerging
-        Technologies, BS Data Science (Morning), supervised by Mr. Ahsan. The full source, tests and
-        documentation live in the project repository; the demo audits shipped with the app are genuine
-        outputs of the same pipeline you are using here.</p></div>
+      <div><h3>Open, tested, and ready to run</h3>
+        <p>The full source code, automated test suite and documentation live in the project
+        repository, and the whole pipeline launches with a single command. The demo audits
+        shipped with the app are genuine outputs of the same pipeline you are using here,
+        so what you see in the demo is exactly what your own model audit will look like.</p></div>
       <div class="chips" style="justify-content:flex-end">""" + "".join(
         f'<span class="chip d">{s}</span>' for s in STACK) + """</div>
     </div></div>""", unsafe_allow_html=True)
