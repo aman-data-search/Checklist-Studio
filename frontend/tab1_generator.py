@@ -27,6 +27,8 @@ DIRECT_DOWNLOAD_ROWS = 50_000  # above this, the CSV is built only when the user
 S = st.session_state
 
 SAMPLES_DIR = Path(__file__).resolve().parent.parent / "data" / "samples"
+INFERENCE_TEMPLATE = (Path(__file__).resolve().parent.parent
+                      / "inference" / "score_with_your_model.py")
 SAMPLE_DATASETS = {
     "Airline reviews": "sample_airline_reviews.csv",
     "Restaurant reviews": "sample_restaurant_reviews.csv",
@@ -253,15 +255,29 @@ def _results():
     if len(view) > TABLE_ROWS:
         st.caption(f"Showing the first {TABLE_ROWS:,} of {len(view):,} pairs. The downloaded CSV contains all {len(suite):,}.")
 
-    d1, d2, _ = st.columns([1.2, 1, 2])
+    d1, d2, d3, _ = st.columns([1.2, 1.2, 1, 1.6])
     with d1:
         csv_download_button("Download stress_test_suite.csv", suite, "stress_test_suite.csv", key="m5_dl_suite", width="stretch")
+    with d2:
+        # Stage 2 helper: the standalone file users edit to plug in their own
+        # local model and produce evaluated_suite.csv for Tab 2.
+        if INFERENCE_TEMPLATE.is_file():
+            st.download_button(
+                "Download inference file (.py)",
+                INFERENCE_TEMPLATE.read_bytes(),
+                file_name="score_with_your_model.py",
+                mime="text/x-python",
+                key="m5_dl_inference",
+                width="stretch",
+                help="Edit predict_proba() in this file to call your model, run it on "
+                     "stress_test_suite.csv, then upload evaluated_suite.csv in Tab 2.",
+            )
     if len(q):
-        with d2:
+        with d3:
             csv_download_button("Quarantine log", q, "quarantine_report.csv", key="m5_dl_q", width="stretch")
     st.caption(
-        "Next step (Stage 2): run this suite on your own model locally with "
-        "`inference/score_with_your_model.py` — edit its `predict_proba()` to call your model, "
+        "Next step (Stage 2): download the inference file above and run this suite on your "
+        "own model locally — edit its `predict_proba()` to call your model, "
         "then upload the `evaluated_suite.csv` it writes in Tab 2. "
         "No model handy? `python -m inference.run_inference` scores it with the bundled baseline."
     )
