@@ -33,7 +33,21 @@ http://localhost:8501. API documentation lives at http://localhost:8000/docs.
 
 ## 3. Run your model locally (Stage 2)
 
-Your model never leaves your machine. From the repository root:
+Your model never leaves your machine.
+
+**Model in your own code?** Use the standalone template
+`inference/score_with_your_model.py`. Open it, edit the `predict_proba()`
+function so it calls your model (the file header shows scikit-learn, PyTorch
+and API examples), then run it on the suite you downloaded from Tab 1:
+
+```bash
+python inference/score_with_your_model.py -i stress_test_suite.csv -o evaluated_suite.csv
+```
+
+That produces the `evaluated_suite.csv` for Tab 2. The template is
+self-contained (only pandas), so you can copy it next to your model code.
+
+**Ready-made backends**, from the repository root:
 
 ```bash
 # Bundled TF-IDF + Logistic Regression baseline
@@ -46,8 +60,8 @@ python -m inference.run_inference -i stress_test_suite.csv -o evaluated_suite.cs
 python -m inference.run_inference -i stress_test_suite.csv -o evaluated_suite.csv --backend hf --model distilbert-base-uncased-finetuned-sst-2-english
 ```
 
-Using a different stack (PyTorch, an LLM API, …)? Fill in the prediction
-columns yourself — the contract is in [csv-contracts.md](csv-contracts.md).
+Whichever route you take, the output contract is the same — see
+[csv-contracts.md](csv-contracts.md).
 `orig_conf`/`mutated_conf` are the probabilities of the predicted labels;
 `mutated_conf_on_orig_pred` (probability of the original label on the mutated
 text) is optional but makes the DIR rule exact.

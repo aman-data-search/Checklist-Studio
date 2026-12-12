@@ -259,6 +259,12 @@ def _results():
     if len(q):
         with d2:
             csv_download_button("Quarantine log", q, "quarantine_report.csv", key="m5_dl_q", width="stretch")
+    st.caption(
+        "Next step (Stage 2): run this suite on your own model locally with "
+        "`inference/score_with_your_model.py` — edit its `predict_proba()` to call your model, "
+        "then upload the `evaluated_suite.csv` it writes in Tab 2. "
+        "No model handy? `python -m inference.run_inference` scores it with the bundled baseline."
+    )
 
 
 # --------------------------------------------------------------------- main

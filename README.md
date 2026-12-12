@@ -53,6 +53,19 @@ Failures are classified into four modes: **Hard Label Flip**, **Confidence Colla
 
 ## Stage 2: scoring with your model
 
+**Your model lives in your own code** (PyTorch, a custom pipeline, an LLM API, …)?
+Use the standalone template [`inference/score_with_your_model.py`](inference/score_with_your_model.py):
+edit its `predict_proba()` function to call your model — examples for scikit-learn,
+PyTorch and APIs are in the file header — then run it on the downloaded suite.
+It writes the `evaluated_suite.csv` you upload in Tab 2. Your model and weights
+never leave your machine.
+
+```bash
+python inference/score_with_your_model.py -i stress_test_suite.csv -o evaluated_suite.csv
+```
+
+Ready-made backends are also included:
+
 ```bash
 # Bundled TF-IDF + Logistic Regression baseline (trained on the fly)
 python -m inference.run_inference -i stress_test_suite.csv -o evaluated_suite.csv
