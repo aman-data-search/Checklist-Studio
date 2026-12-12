@@ -170,6 +170,17 @@ python scripts/build_datasets.py   # samples + training set (seed 42)
 python scripts/build_demo.py       # demo audits via the real pipeline
 ```
 
+## Team
+
+CheckList Studio was built by a six-member team:
+
+- Muhammad Aman Ghouri
+- Masoom Sakina
+- Nimra Ashraf
+- Muskan Chaudhary
+- Ahbab Zainab
+- Ayesha Rizwan
+
 ## References
 
 1. M. T. Ribeiro, T. Wu, C. Guestrin, and S. Singh, "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList," *ACL 2020*, pp. 4902–4912.
